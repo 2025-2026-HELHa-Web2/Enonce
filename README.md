@@ -132,7 +132,10 @@ Mais si vous implémentez toutes les fonctionnalités mais que la qualité du co
 
 ## 5. Modalités du Q3
 
-- Si vous n’obtenez pas au moins 10/20 au Q1, vous pouvez repasser l’examen au Q3. Celui-ci sera basé sur les mêmes modalités qu’au Q1 et sur le même énoncé. Vous devez donc continuer à travailler sur votre projet pour l’améliorer et le compléter.
-- Votre projet doit être remis au plus tard la veille de l'examen de Q3, toujours sur le git qui vous a été assigné. Si vous n'êtes plus dans le même groupe, vous pouvez demander un nouveau dépôt GitHub pour Q3.
-- À cette même date, vous réaliserez une vidéo (une par groupe) qui explique explicitement ce qui a été fait dans le projet et ce qui n'a pas été fait. Suivez les mêmes modalités que pour le Q1.
+- Si vous n’obtenez pas au moins 10/20 au Q1, vous pouvez repasser l’examen au Q3. Celui-ci porte sur le même énoncé et le même projet. Vous devez donc continuer à travailler sur votre projet pour l’améliorer et le compléter.
+- **Date de remise :** votre projet doit être remis au plus tard le **vendredi 14 août à 18h**.
+- Le code doit être déposé sur le **git qui vous a été assigné**, sur la branche principale (pas une autre branche). Le professeur prendra la dernière version disponible sur cette branche à la date de remise.
+- Si vous souhaitez changer de dépôt Git (par exemple parce que vous changez de groupe), vous devez en faire la demande au professeur **au plus tard le 7 août**.
+- À cette même date (**vendredi 14 août à 18h**), vous réaliserez une vidéo (une par groupe) qui explique explicitement ce qui a été fait dans le projet et ce qui n'a pas été fait. Cette vidéo doit montrer une démonstration complète de votre application. Vous devez également expliquer les grandes lignes de votre code et les choix de conception que vous avez faits. La vidéo doit être déposée sur un service de partage de vidéos (YouTube, OneDrive, etc.). Le lien vers la vidéo doit être inclus dans le README.md de votre projet (faites attention à ce que le lien soit accessible sans connexion ou avec une connexion HELHa).
+- **Examen de Q3 :** il n'y a **pas d'examen écrit**. L'épreuve est **orale**, passée **en groupe**. Vous utiliserez les petits ordinateurs et un logiciel mis à disposition par le professeur. L'examen se déroule collectivement, par groupe, mais chaque étudiant est évalué **individuellement**.
 - Pour rappel et tout comme au Q1, si vous n'obtenez pas au moins 8/20 à l'examen, la note est dite absorbante et devient la note de l'UE, indépendamment de la note obtenue pour le projet en tant que tel.
